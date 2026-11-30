@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "checkpoint": "14319bdaa18c2a0fa3e07b8b2b487c4bd2713b0f00b3cd974c3adaea9dff11cf",
+    "mask": {
+      "data": "3df49fe6707da8863ef7723a131b6be96047cd765922cffd1522f938609adbe3",
+      "cases": [
+        [
+          "random",
+          0.3
+        ],
+        [
+          "block",
+          0.4
+        ]
+      ],
+      "mask": "sample-id-v1",
+      "patch": 4,
+      "seed": 42,
+      "threshold": 0.1,
+      "metric": "equal-case-mse-v2"
+    },
+    "split": "val",
+    "protocol": "v1-f1.45-precision.20-seam.20-localSSIM.15-guards-v1",
+    "render": "contrast"
+  },
+  "result": {
+    "random": {
+      "mse": 0.02612409905327691,
+      "mae": 0.07012511664496528,
+      "precision": 0.8251874271946157,
+      "recall": 0.8933260040095712,
+      "f1": 0.8579058778471874,
+      "seam_f1": 0.9390173211636521,
+      "ssim": 0.9387904399104683,
+      "masked_ssim": 0.8897575254112221,
+      "gray_bg": 0.06346034383396576
+    },
+    "block": {
+      "mse": 0.08264391682942708,
+      "mae": 0.18376849568684897,
+      "precision": 0.5852464195450716,
+      "recall": 0.8790891226447809,
+      "f1": 0.7026856163301035,
+      "seam_f1": 0.9271971381610751,
+      "ssim": 0.6754001377410468,
+      "masked_ssim": 0.4568944372947084,
+      "gray_bg": 0.32096973998118056
+    }
+  }
+}

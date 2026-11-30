@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "checkpoint": "095e53f0ef177b93c31da77217d3bbfb87ef691f63b9a85cd1ce4896e047317e",
+    "protocol": {
+      "data": "3df49fe6707da8863ef7723a131b6be96047cd765922cffd1522f938609adbe3",
+      "cases": [
+        [
+          "random",
+          0.3
+        ],
+        [
+          "block",
+          0.4
+        ]
+      ],
+      "mask": "sample-id-v1",
+      "patch": 4,
+      "seed": 42,
+      "threshold": 0.1,
+      "metric": "equal-case-mse-v2"
+    }
+  },
+  "result": {
+    "score": 0.053115627882215716,
+    "cases": {
+      "random": {
+        "mse": 0.025357995775010852,
+        "mae": 0.07761854790581597,
+        "stroke_mae": 0.19831592729460715
+      },
+      "block": {
+        "mse": 0.08087325998942058,
+        "mae": 0.19586331787109376,
+        "stroke_mae": 0.32792570862377485
+      }
+    }
+  }
+}

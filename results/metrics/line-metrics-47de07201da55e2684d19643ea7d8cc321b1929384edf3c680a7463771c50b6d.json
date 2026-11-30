@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "checkpoint": "4964196e1a52a31220af025a23aaa10973a62e3d73157e122598aa10d4def691",
+    "mask": {
+      "data": "3df49fe6707da8863ef7723a131b6be96047cd765922cffd1522f938609adbe3",
+      "cases": [
+        [
+          "random",
+          0.3
+        ],
+        [
+          "block",
+          0.4
+        ]
+      ],
+      "mask": "sample-id-v1",
+      "patch": 4,
+      "seed": 42,
+      "threshold": 0.1,
+      "metric": "equal-case-mse-v2"
+    },
+    "split": "6254bc2691909a151cbb9aa38ba43ee54b7c4ef5eb940741136af39bb41f8ddb",
+    "protocol": "v1-f1.45-precision.20-seam.20-localSSIM.15-guards-v1",
+    "render": "legacy"
+  },
+  "result": {
+    "random": {
+      "mse": 0.02712551964653863,
+      "mae": 0.07378778500027126,
+      "precision": 0.8267415615061044,
+      "recall": 0.875135751520417,
+      "f1": 0.850250593510947,
+      "seam_f1": 0.9342160519750006,
+      "ssim": 0.9351438748278237,
+      "masked_ssim": 0.8813548519041946,
+      "gray_bg": 0.061893475664377424
+    },
+    "block": {
+      "mse": 0.08160127894083659,
+      "mae": 0.18352332305908203,
+      "precision": 0.6020624232414348,
+      "recall": 0.8674018822739822,
+      "f1": 0.7107761341407778,
+      "seam_f1": 0.931088021019945,
+      "ssim": 0.676315534607438,
+      "masked_ssim": 0.46092788399188134,
+      "gray_bg": 0.29542632532169155
+    }
+  }
+}

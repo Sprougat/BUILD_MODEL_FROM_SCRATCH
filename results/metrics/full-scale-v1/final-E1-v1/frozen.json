@@ -1,0 +1,76 @@
+{
+  "sha256": "2f7bb0de824ae17ea9d95500a6dbbb197d74208b9fba59c5e8c71d6969080351",
+  "payload": {
+    "identity": {
+      "release": "final-E1-v1",
+      "experiment": "E1",
+      "run": "5f8413ccf5457772aedaab82b04d68ac03a3ff51b725aed45f20d5a886bc6371",
+      "architecture": "conditional-unet-epsilon-v1",
+      "checkpoint": "checkpoints/full-scale-v1/full-E1-5f8413ccf5457772aedaab82b04d68ac03a3ff51b725aed45f20d5a886bc6371/best-6000-e6a95121b898.pt",
+      "checkpoint_sha256": "35dcfacce0b0b14b83300cf4af6b888f22be14296f20505bdb73f45aa1ca9e10",
+      "step": 6000,
+      "dataset": "2540ca4667714f454945ca9bfb4adb577d5f5be05fb3f9c283461dc0dab44cf1",
+      "source": "f43bd6fb99af9ad9a96e5bfd25efe19796486890141d35e25f8c2d8713c086e8",
+      "validation_sha256": "350c19f7c439f27647e9504f747ad7142651e8c34bce0e11159d718bae0dbe8c",
+      "inference": {
+        "schedule": "cosine-s008-v1",
+        "diffusion_steps": 100,
+        "schedule_sha256": "bf0561b8e9e3389c93d4046f9e43e7ee40a63f99f9a040b3acaa51a7ac048817",
+        "sampler": "ddim",
+        "eta": 0,
+        "sample_steps": 25,
+        "seed": 42,
+        "candidates": 1,
+        "candidate_index": 0,
+        "noise": "E-noise-v1",
+        "mask_protocol": "4x4-id-raw-gate016-v1",
+        "cases": [
+          [
+            "random",
+            0.3
+          ],
+          [
+            "block",
+            0.4
+          ]
+        ],
+        "patch": 4,
+        "renderer": "gate:.16",
+        "stroke_threshold": 0.1,
+        "classes": [
+          "cat",
+          "fish",
+          "house"
+        ],
+        "dtype": "float32",
+        "device_type": "cuda",
+        "batch": 16
+      },
+      "metrics": "historical-line-counts-v1",
+      "include_fresh": true,
+      "splits": {
+        "test": {
+          "size": 1500,
+          "ids_sha256": "3eb36b14aff8a77a86e57af2faffe2dca77f1e8645ff1f642ae6a4784feef39d"
+        },
+        "fresh": {
+          "size": 600,
+          "ids_sha256": "9e19ac87cd6b2b6c1f691015cabd573a4e45eb1f6925aa3d39b244c6fd8e2666"
+        }
+      },
+      "gallery_ids": [
+        101129,
+        54074,
+        4295030401,
+        4295045944,
+        8590045166,
+        8589934683
+      ]
+    },
+    "splits": [
+      "test",
+      "fresh"
+    ],
+    "fresh_exclusion": null
+  }
+}

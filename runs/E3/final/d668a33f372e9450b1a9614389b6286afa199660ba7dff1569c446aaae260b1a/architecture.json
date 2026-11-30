@@ -1,0 +1,1 @@
+{"name": "E3-context-film-v1", "image": 28, "channels": [24, 48, 96], "heads": 4, "layers": 2, "classes": ["cat", "fish", "house"], "diffusion_steps": 100, "sample_steps": 25, "schedule": "cosine-s008-v1"}

@@ -1,0 +1,306 @@
+{
+  "sha256": "2791a5397bf07391118d63b7b1532595a98996ef5f6e3e63664af626d4629732",
+  "payload": {
+    "version": "e1-validation-showcase-v1",
+    "release_sha256": "2f7bb0de824ae17ea9d95500a6dbbb197d74208b9fba59c5e8c71d6969080351",
+    "checkpoint_sha256": "35dcfacce0b0b14b83300cf4af6b888f22be14296f20505bdb73f45aa1ca9e10",
+    "dataset": "2540ca4667714f454945ca9bfb4adb577d5f5be05fb3f9c283461dc0dab44cf1",
+    "split": "val",
+    "validation_ids_sha256": "bbc8f675f050262d17e28404747368e1777a29b64bb0692064e1536b1399e4c3",
+    "frozen_inference": {
+      "schedule": "cosine-s008-v1",
+      "diffusion_steps": 100,
+      "schedule_sha256": "bf0561b8e9e3389c93d4046f9e43e7ee40a63f99f9a040b3acaa51a7ac048817",
+      "sampler": "ddim",
+      "eta": 0,
+      "sample_steps": 25,
+      "seed": 42,
+      "candidates": 1,
+      "candidate_index": 0,
+      "noise": "E-noise-v1",
+      "mask_protocol": "4x4-id-raw-gate016-v1",
+      "cases": [
+        [
+          "random",
+          0.3
+        ],
+        [
+          "block",
+          0.4
+        ]
+      ],
+      "patch": 4,
+      "renderer": "gate:.16",
+      "stroke_threshold": 0.1,
+      "classes": [
+        "cat",
+        "fish",
+        "house"
+      ],
+      "dtype": "float32",
+      "device_type": "cuda",
+      "batch": 16
+    },
+    "showcase_candidates": 3,
+    "batch_size": 6,
+    "sample_rule": "numpy-default_rng(seed+class)-choice-2-without-replacement",
+    "ranking": "1-(0.60*seam_xor_over_union+0.30*stroke_density_difference+0.10*mean_4p(1-p)); first max",
+    "torch_version": "2.15.0+cu132",
+    "numpy_version": "2.4.6",
+    "device": "cuda",
+    "choices": [
+      {
+        "kind": "random",
+        "ratio": 0.3,
+        "category": "cat",
+        "validation_id": 99574,
+        "mask_sha256": "fb48e3e91e42fb2d54846fc9e9cdd07b3960ff7800052e849bd97d4467bd7af4",
+        "seeds": [
+          383912692935376203,
+          90521592326587902,
+          526012359609723259
+        ],
+        "scores": [
+          0.718092065981908,
+          0.6818131286739648,
+          0.7276364844969526
+        ],
+        "selected_candidate": 3,
+        "selected_seed": 526012359609723259,
+        "selection": "automatic",
+        "image_sha256": "deb44041abbd941846613ceccfd0259e9d5dff25529833e78ee686ce5ad358c6"
+      },
+      {
+        "kind": "random",
+        "ratio": 0.3,
+        "category": "cat",
+        "validation_id": 41080,
+        "mask_sha256": "a277453733554e625cc3852059ef3c7746a0630e4d278347e81dbc8b3518f869",
+        "seeds": [
+          56616217505150758,
+          1011357237450727012,
+          145956618346607269
+        ],
+        "scores": [
+          0.7355713316620112,
+          0.6932576915878387,
+          0.6929857442302549
+        ],
+        "selected_candidate": 1,
+        "selected_seed": 56616217505150758,
+        "selection": "automatic",
+        "image_sha256": "66b56bbd90b2a80730642f6f094dacc7388645bbc8018d0ff41d1d83b83bbe58"
+      },
+      {
+        "kind": "random",
+        "ratio": 0.3,
+        "category": "fish",
+        "validation_id": 4295086757,
+        "mask_sha256": "926d2ac53c5e33a3766b668f55a332f9bde51624c727cc5ca362fac72bd1ca6f",
+        "seeds": [
+          701771784391635201,
+          192251304363138413,
+          988664627031234059
+        ],
+        "scores": [
+          0.798644796129971,
+          0.8398650390071389,
+          0.8120479333967716
+        ],
+        "selected_candidate": 2,
+        "selected_seed": 192251304363138413,
+        "selection": "automatic",
+        "image_sha256": "16852e25d917f8c535a514dff5234feac63c0151764853ea4fd70b3dddb06674"
+      },
+      {
+        "kind": "random",
+        "ratio": 0.3,
+        "category": "fish",
+        "validation_id": 4295009718,
+        "mask_sha256": "4b1fa050d1bec4cb922aa7b90c8a93163713c88a5b05f330437bff132ae8f725",
+        "seeds": [
+          362496843420317264,
+          35732507294783967,
+          793156677685344233
+        ],
+        "scores": [
+          0.7378834542319987,
+          0.7236874736629344,
+          0.766189654842002
+        ],
+        "selected_candidate": 3,
+        "selected_seed": 793156677685344233,
+        "selection": "automatic",
+        "image_sha256": "fe27f49aa135ac4b0d714d73148fe6a0bb8b1324de691d66049a1c2d8d15d4f3"
+      },
+      {
+        "kind": "random",
+        "ratio": 0.3,
+        "category": "house",
+        "validation_id": 8590064524,
+        "mask_sha256": "ca5703222f9d1c93b7bbee2103f00e4d9a039ac84253030b3a1cb298f9cf81a0",
+        "seeds": [
+          607640106379287214,
+          545455345367061111,
+          125348610781376747
+        ],
+        "scores": [
+          0.8384575515727143,
+          0.8396663534385037,
+          0.7679979149701988
+        ],
+        "selected_candidate": 2,
+        "selected_seed": 545455345367061111,
+        "selection": "automatic",
+        "image_sha256": "833a50abea72c3133c1ee322a02dab1f648be6d95ad57492ad5f8d57b4cef0b5"
+      },
+      {
+        "kind": "random",
+        "ratio": 0.3,
+        "category": "house",
+        "validation_id": 8589982343,
+        "mask_sha256": "e3f3b62b1c16ba05b115ab1a090970f1d3e88155df19c2c939fc98d36a8ebe67",
+        "seeds": [
+          99178344278049321,
+          957190865817077303,
+          89809236840717268
+        ],
+        "scores": [
+          0.7609750148275155,
+          0.6861704686734055,
+          0.7080383488195525
+        ],
+        "selected_candidate": 1,
+        "selected_seed": 99178344278049321,
+        "selection": "automatic",
+        "image_sha256": "31edef67579c67370ca12e23868553f29c6da30b4f88fe370914709dad4146c0"
+      },
+      {
+        "kind": "block",
+        "ratio": 0.4,
+        "category": "cat",
+        "validation_id": 99574,
+        "mask_sha256": "f4951c6c2ae530ac7db8f91a4b84f9572be430e443aae6719893a5db367ee14a",
+        "seeds": [
+          789732571337563816,
+          890857662532066885,
+          175729642114729704
+        ],
+        "scores": [
+          0.8312934316831331,
+          0.7443598925282408,
+          0.7838158302546843
+        ],
+        "selected_candidate": 1,
+        "selected_seed": 789732571337563816,
+        "selection": "automatic",
+        "image_sha256": "c77170b18b57c6cff0e1ae0e6335a011442a4b1d4ad2965993cee22b0c62d197"
+      },
+      {
+        "kind": "block",
+        "ratio": 0.4,
+        "category": "cat",
+        "validation_id": 41080,
+        "mask_sha256": "5aa93da575f0d5d1d49b954637d928863be1c010b33912b60697290a333a50ef",
+        "seeds": [
+          39503044958076553,
+          225033196203125847,
+          742401709127100067
+        ],
+        "scores": [
+          0.8094385972848893,
+          0.7824833653162816,
+          0.7633524498884646
+        ],
+        "selected_candidate": 1,
+        "selected_seed": 39503044958076553,
+        "selection": "automatic",
+        "image_sha256": "b3a921617642cf8c34e402daafd9529bfd0462ac867c5053f9b95e256a132a07"
+      },
+      {
+        "kind": "block",
+        "ratio": 0.4,
+        "category": "fish",
+        "validation_id": 4295086757,
+        "mask_sha256": "77551f0722766b3898f680e325b4ac267266c1e7732cc74484e6fb0969e8dd5d",
+        "seeds": [
+          619298323249351366,
+          853704869599414720,
+          196356120260961922
+        ],
+        "scores": [
+          0.8122251696977086,
+          0.8013087349373033,
+          0.5965794450259113
+        ],
+        "selected_candidate": 1,
+        "selected_seed": 619298323249351366,
+        "selection": "automatic",
+        "image_sha256": "d44a06c921bb054b7baa46fab5a9356add69189e75c019c2f3951e9cf0a65214"
+      },
+      {
+        "kind": "block",
+        "ratio": 0.4,
+        "category": "fish",
+        "validation_id": 4295009718,
+        "mask_sha256": "f4951c6c2ae530ac7db8f91a4b84f9572be430e443aae6719893a5db367ee14a",
+        "seeds": [
+          45070702669209741,
+          468235118041414743,
+          356374247617433618
+        ],
+        "scores": [
+          0.6299413535388629,
+          0.5952071475503675,
+          0.6203452393714984
+        ],
+        "selected_candidate": 1,
+        "selected_seed": 45070702669209741,
+        "selection": "automatic",
+        "image_sha256": "54ae577c0a1da1913cab0e93ed5b22a23f2c68f71418e5306572111f94b2a008"
+      },
+      {
+        "kind": "block",
+        "ratio": 0.4,
+        "category": "house",
+        "validation_id": 8590064524,
+        "mask_sha256": "f1577cf2986348d7cc66d38371c6f5479505e6ea71b25f4a669ac2afb72c049c",
+        "seeds": [
+          241264851311920249,
+          15328166474233543,
+          101430777279178546
+        ],
+        "scores": [
+          0.4074309649166433,
+          0.48315754978529213,
+          0.42418268017634786
+        ],
+        "selected_candidate": 2,
+        "selected_seed": 15328166474233543,
+        "selection": "automatic",
+        "image_sha256": "dbc6e1363e9a9f9d41c4ce62b9fa5c148c031407f139f3eed40d3bdcf6f91f7f"
+      },
+      {
+        "kind": "block",
+        "ratio": 0.4,
+        "category": "house",
+        "validation_id": 8589982343,
+        "mask_sha256": "3d8d85dd0ba4163f1cf0eb8700c2a4daf9ff3ccbb98c87e2f9a79611ed1031be",
+        "seeds": [
+          1051229325688950162,
+          628522438350370871,
+          741574007086659752
+        ],
+        "scores": [
+          0.6934993610487987,
+          0.7796064150946218,
+          0.7869133756293737
+        ],
+        "selected_candidate": 3,
+        "selected_seed": 741574007086659752,
+        "selection": "automatic",
+        "image_sha256": "833357270c8a434444144ea970e94b2e6760a0492961c36204a3d0e0723b6208"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "checkpoint": "4964196e1a52a31220af025a23aaa10973a62e3d73157e122598aa10d4def691",
+    "data": "3df49fe6707da8863ef7723a131b6be96047cd765922cffd1522f938609adbe3",
+    "probe": "inner6-v1"
+  },
+  "result": {
+    "mse_large": 0.12134961361355252,
+    "mse_more_context": 0.06734124077690973,
+    "gray_black": 0.4679135649779479,
+    "gray_white": 0.2505425524467365,
+    "gray_target_mean": 0.3707687124761904
+  }
+}
